@@ -1,0 +1,7 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path=".editorconfig" />
+    <File Path="overview.md" />
+  </Folder>
+  <Project Path="JWTAuthenticationAPI/JWTAuthenticationAPI.csproj" />
+</Solution>
